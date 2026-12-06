@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Giao tiếp tiếng Anh đời sống – Phần 2</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap&subset=vietnamese">
+<style>
+:root{--bg:#fffaf3;--ink:#1c2a6b;--muted:#5b6490;--card:#fff;--line:#e8e1f3;--y:#fdb827;--c:#f2677a;--t:#2fb3a3;--p:#7a5cc7;--ok:#1f9d6b;--no:#d9475c;--shadow:rgba(28,42,107,.12);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#12163a;--ink:#f1efff;--muted:#a9afd8;--card:#1c2150;--line:#2f3670;--shadow:rgba(0,0,0,.35);--ok:#4cd6a0;--no:#ff7a8e}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#12163a;--ink:#f1efff;--muted:#a9afd8;--card:#1c2150;--line:#2f3670;--shadow:rgba(0,0,0,.35);--ok:#4cd6a0;--no:#ff7a8e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Nunito","Segoe UI","Helvetica Neue",Roboto,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+#bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:5px;width:100%;transform:scaleX(0);transform-origin:0 0;will-change:transform;background:linear-gradient(90deg,var(--y),var(--c),var(--p),var(--t));z-index:31}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;padding:70px 0 120px}
+.hero .wrap{position:relative;z-index:2}
+.word{font-size:clamp(54px,15vw,112px);font-weight:900;letter-spacing:-.02em;line-height:1.25;margin:0}
+.word b{background:var(--y);color:#1c2a6b;padding:0 .08em;border-radius:.1em;display:inline-block;animation:pop .9s cubic-bezier(.2,1.4,.4,1) both}
+.word span{display:inline-block;animation:pop .9s .25s cubic-bezier(.2,1.4,.4,1) both}
+.sub{font-size:clamp(26px,7.5vw,50px);font-weight:900;margin:4px 0 0;line-height:1.25}
+.ipa{font-size:20px;color:var(--muted);margin:8px 0 22px}
+.quote{max-width:450px;font-size:18px;margin:0}
+.quote em{display:block;font-style:normal;font-weight:800;margin-top:10px}
+.dash{display:block;width:72px;height:4px;border-radius:4px;background:var(--c);margin-top:16px}
+.hint{margin-top:30px;display:inline-flex;gap:10px;align-items:center;font-weight:800;color:var(--p);text-decoration:none}
+.hint i{width:34px;height:34px;border-radius:50%;background:var(--p);color:#fff;display:grid;place-items:center;font-style:normal;animation:bob 1.6s infinite}
+.shape{position:absolute;z-index:1}
+.hero.off *{animation-play-state:paused!important}
+.birds{position:absolute;top:8%;left:4%;z-index:1;display:flex;gap:18px}
+.birds svg{width:26px;height:20px;animation:fly 4s ease-in-out infinite}
+.birds svg:nth-child(2n){animation-delay:-1.2s}.birds svg:nth-child(3n){animation-delay:-2.4s}
+.waves{position:absolute;bottom:-2px;left:0;width:100%;height:110px;z-index:1}
+.waves path{animation:sway 7s ease-in-out infinite alternate}.waves path+path{animation-duration:9s}
+@keyframes pop{from{transform:scale(.4) rotate(-6deg);opacity:0}to{transform:none;opacity:1}}
+@keyframes bob{50%{transform:translateY(7px)}}
+@keyframes fly{50%{transform:translateY(-12px) rotate(-8deg)}}
+@keyframes sway{to{transform:translateX(-40px)}}
+.chips{position:sticky;top:calc(env(safe-area-inset-top,0px) + 5px);z-index:20;display:flex;gap:8px;overflow-x:auto;padding:10px 20px;background:var(--bg);scrollbar-width:none}
+.chips a{flex:none;text-decoration:none;color:var(--ink);font-weight:800;font-size:14px;padding:7px 14px;border-radius:99px;border:2px solid var(--line);transition:.25s}
+.chips a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center;padding:14px 20px 0;font-size:14px;font-weight:700;color:var(--muted)}
+.tools select,.tools button{font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:12px;padding:6px 10px}
+.tools button{cursor:pointer}
+.sec{position:relative;padding:60px 0 30px}
+.sec .blob{position:absolute;pointer-events:none;z-index:0}
+.sec .wrap{position:relative;z-index:1}
+.tag{display:inline-block;font-weight:900;color:#fff;padding:6px 16px;border-radius:99px;background:var(--col);font-size:14px}
+h2{font-size:clamp(26px,6vw,38px);line-height:1.2;margin:14px 0 4px;letter-spacing:-.01em}
+h3{margin:36px 0 2px;font-size:21px}
+.vi{color:var(--muted);margin:0 0 16px;font-weight:600}
+.play{display:inline-flex;align-items:center;gap:10px;border:0;cursor:pointer;font:inherit;font-weight:900;color:#fff;background:var(--col);padding:11px 20px;border-radius:99px;box-shadow:0 8px 0 -2px color-mix(in srgb,var(--col) 60%,#000);transition:transform .15s}
+.play:active{transform:translateY(4px);box-shadow:none}
+.play.live{animation:pulse 1.2s infinite}
+@keyframes pulse{50%{transform:scale(1.04)}}
+.chat{display:flex;flex-direction:column;gap:14px;margin:22px 0}
+.line{display:flex;gap:10px;max-width:90%;cursor:pointer;opacity:0;transform:translateX(-26px);transition:opacity .6s,transform .6s}
+.line.r{align-self:flex-end;flex-direction:row-reverse;transform:translateX(26px)}
+.line.in{opacity:1;transform:none}
+.av{flex:none;width:40px;height:40px;border-radius:50%;background:var(--col);color:#fff;font-weight:900;display:grid;place-items:center}
+.line.r .av{background:var(--col2)}
+.bub{background:var(--card);border:2px solid var(--line);border-radius:6px 20px 20px 20px;padding:10px 16px;box-shadow:0 2px 6px var(--shadow);transition:border-color .25s,background .25s,transform .25s}
+.line.r .bub{border-radius:20px 6px 20px 20px}
+.bub small{display:block;font-weight:800;color:var(--muted);font-size:12px}
+.line.say .bub{border-color:var(--col);background:color-mix(in srgb,var(--col) 14%,var(--card));transform:scale(1.03)}
+mark{background:linear-gradient(transparent 55%,color-mix(in srgb,var(--y) 75%,transparent) 55%);color:inherit;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:20px}
+.idi{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:12px 14px 20px 20px;cursor:pointer;position:relative;overflow:hidden;opacity:0;transform:translateY(18px) rotate(1deg);transition:opacity .5s,transform .5s,border-color .2s}
+.idi.in{opacity:1;transform:none}.idi:hover{border-color:var(--col)}
+.idi::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--col)}
+.idi b{display:block;padding-right:22px}.idi span{display:block;color:var(--muted);font-size:14.5px}
+.idi i{position:absolute;right:10px;top:8px;font-style:normal;font-size:13px}
+.idi em{position:absolute;left:20px;bottom:3px;font-style:normal;font-size:11px;font-weight:900;color:var(--muted);opacity:.6}
+.score{position:sticky;top:calc(env(safe-area-inset-top,0px) + 56px);z-index:15;display:flex;align-items:center;gap:12px;background:var(--card);border:2px solid var(--line);border-radius:99px;padding:8px 16px;margin:18px 0;font-weight:900;box-shadow:0 2px 6px var(--shadow)}
+.score .trk{flex:1;height:10px;border-radius:9px;background:var(--line);overflow:hidden}
+.score .fill{height:100%;width:0;background:linear-gradient(90deg,var(--t),var(--y));transition:width .5s}
+.ex{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:16px 18px;margin:14px 0;box-shadow:0 2px 6px var(--shadow);transition:border-color .3s}
+.ex.done.ok{border-color:var(--ok)}.ex.done.bad{border-color:var(--no)}
+.ex .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--col);color:#fff;font-weight:900;font-size:14px;margin-bottom:6px}
+.ex .q p{margin:2px 0}
+.blank{display:inline-block;min-width:70px;border-bottom:3px dashed var(--col);text-align:center;font-weight:900}
+.blank.f{border-bottom-style:solid;color:var(--ok);padding:0 4px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin-top:12px}
+.opt{font:inherit;font-weight:800;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:9px 12px;cursor:pointer;text-align:left;transition:.2s}
+.opt:hover:not(:disabled){border-color:var(--col);transform:translateY(-2px)}
+.opt:disabled{cursor:default}
+.opt.ok{background:color-mix(in srgb,var(--ok) 20%,var(--card));border-color:var(--ok);animation:pop .4s}
+.opt.no{background:color-mix(in srgb,var(--no) 18%,var(--card));border-color:var(--no);animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.fb{display:none;margin-top:12px;padding:10px 14px;border-radius:14px;background:color-mix(in srgb,var(--col) 12%,var(--card));font-size:15px}
+.ex.done .fb{display:block;animation:pop .45s}
+.fb button{font:inherit;font-weight:800;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:99px;padding:3px 12px;margin-left:6px;cursor:pointer}
+.final{display:none;text-align:center;background:var(--card);border:3px solid var(--y);border-radius:26px;padding:24px;margin:26px 0}
+.final.show{display:block;animation:pop .6s}
+.final h3{margin:0 0 6px;font-size:26px}
+.final button{font:inherit;font-weight:900;color:#fff;background:var(--p);border:0;border-radius:99px;padding:10px 22px;cursor:pointer;margin-top:10px}
+footer{text-align:center;color:var(--muted);padding:50px 20px 90px;font-weight:700}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.line,.idi{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header class="hero">
+  <div class="birds" aria-hidden="true"></div>
+  <svg class="shape" style="right:-60px;top:-40px;width:300px" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="90" fill="#fdb827" opacity=".85"/><circle cx="100" cy="100" r="55" fill="#ffd36b"/></svg>
+  <svg class="shape" style="right:6%;top:22%;width:140px" viewBox="0 0 120 200" aria-hidden="true"><rect x="54" y="90" width="12" height="110" fill="#7a5cc7"/><ellipse cx="60" cy="60" rx="42" ry="56" fill="#f2677a"/><ellipse cx="60" cy="60" rx="22" ry="56" fill="#fdb827"/><ellipse cx="30" cy="120" rx="26" ry="12" fill="#7a5cc7" transform="rotate(-25 30 120)"/><ellipse cx="90" cy="130" rx="26" ry="12" fill="#7a5cc7" transform="rotate(25 90 130)"/></svg>
+  <svg class="shape" style="right:-70px;bottom:14%;width:330px" viewBox="0 0 300 160" aria-hidden="true"><path d="M0 160a150 150 0 0 1 300 0z" fill="#2fb3a3"/><path d="M40 160a110 110 0 0 1 220 0z" fill="#f6b4d3"/><path d="M80 160a70 70 0 0 1 140 0z" fill="#fdb827"/></svg>
+  <svg class="waves" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true"><path d="M-60 60 Q 100 20 260 60 T 580 60 T 900 60 T 1260 60 V110 H-60z" fill="#5cc3e8"/><path d="M-60 80 Q 100 50 260 80 T 580 80 T 900 80 T 1260 80 V110 H-60z" fill="#2f6fd0"/></svg>
+  <div class="wrap">
+    <h1 class="word"><b>G</b><span>iao tiếp</span></h1>
+    <p class="sub">tiếng Anh đời sống · Phần 2</p>
+    <p class="ipa">/ˈdaɪ.ə.lɒɡ/</p>
+    <p class="quote">12 hội thoại, 30 cụm từ thông dụng và 30 bài tập chấm điểm ngay khi bạn chọn. Bấm vào câu bất kỳ để nghe giọng đọc mẫu.<em>Học tới đâu, biết đáp án tới đó.</em></p>
+    <span class="dash"></span>
+    <a class="hint" href="#cd1"><i>↓</i> Bắt đầu học</a>
+  </div>
+</header>
+<nav class="chips" id="chips"></nav>
+<div class="tools">
+  <label>Tốc độ <select id="rate"><option value=".7">Chậm</option><option value=".9" selected>Vừa</option><option value="1.05">Nhanh</option></select></label>
+  <label>Giọng <select id="voice"></select></label>
+  <button id="stop" type="button">■ Dừng đọc</button>
+  <button id="theme" type="button">◐ Sáng/Tối</button>
+</div>
+<div id="app"></div>
+<footer>Mỗi ngày một chút, nói tiếng Anh sẽ thật tự nhiên!</footer>
+<script>
+var T=[
+{t:"Đồng ý & Không đồng ý",en:"Agreeing & Disagreeing",col:"#f2677a",col2:"#7a5cc7",D:[
+ {t:"Trò chuyện xem phim",n:"Hai bạn trẻ tán chuyện về bộ phim vừa xem tối qua.",L:[["Mark","The movie last night was so action-packed!"],["Anna","{{Absolutely}}! {{That's for sure}}. The main character was amazing."],["Mark","Do you think they will make a part 2 next year?"],["Anna","{{I don't think so}}. The director said he wanted to rest."]]},
+ {t:"Ăn uống & Mượn đồ",n:"Rủ nhau uống trà sữa và từ chối cho mượn áo mới.",L:[["David","Should we order bubble tea for dessert?"],["Lisa","{{I suppose so}}, though I'm trying to cut down on sugar."],["David","Hey, can I borrow your brand new jacket tonight?"],["Lisa","{{No way}}! You lost my favourite hat last week!"]]}]},
+{t:"Hỏi thông tin & Làm rõ",en:"Asking for Info & Clarifying",col:"#2fb3a3",col2:"#fdb827",D:[
+ {t:"Tình cờ hỏi đường trên phố",n:"Hỏi thăm quán cà phê tiện lợi ven đường.",L:[["Emma","Excuse me, {{do you happen to know if}} there's a coffee shop near here?"],["John","{{Could you tell me if}} you want a quiet place to work or just a quick take-away?"],["Emma","Oh, just a quick take-away coffee!"],["John","There's a nice bakery right across the street."]]},
+ {t:"Buổi hẹn cuối tuần",n:"Bàn lại lịch đi dã ngoại cuối tuần do dự báo thời tiết.",L:[["Tim","Let's change our picnic plans for this Sunday."],["Amy","{{What exactly do you mean}}? Are we canceling it?"],["Tim","{{To the best of my knowledge}}, it will rain all day. {{If I'm not mistaken}}, the park is closed anyway."]]}]},
+{t:"Khuyến khích & Ủng hộ",en:"Encouraging & Supporting",col:"#fdb827",col2:"#2fb3a3",D:[
+ {t:"Học trượt ván",n:"Động viên bạn tập trượt ván ngoài công viên.",L:[["Tom","Learning how to skateboard is so hard. I keep falling!"],["Sarah","Come on, {{don't give up}}! {{You can do it}}! Everyone falls at first."],["Tom","My legs are hurting so much..."],["Sarah","Just {{hang in there}}. Practice for 10 more minutes!"]]},
+ {t:"Khen ngợi sở thích",n:"Mẹ động viên con trai tiếp tục đam mê làm bánh.",L:[["Mom","Your homemade cakes taste delicious, Alex. {{Keep up the good work}}!"],["Alex","Thanks Mom! I'm thinking of signing up for a baking contest."],["Mom","{{Go for it}}! I'm behind you 100%."]]}]},
+{t:"Cảm xúc & Trạng thái",en:"Feelings & States",col:"#7a5cc7",col2:"#f2677a",D:[
+ {t:"Đi chơi về & Đói bụng",n:"Than mệt mỏi sau khi đi mua sắm và nhờ mua đồ ăn.",L:[["Chris","Do you want to go to the night market with us?"],["Kelly","I can't. I spent all day walking at the mall and {{I'm exhausted}}."],["Chris","Can I bring you some food on my way back?"],["Kelly","Please do! I skipped dinner so {{I'm starving}}."]]},
+ {t:"Cảm cúm & Trúng vé",n:"Trò chuyện về sức khỏe và niềm vui trúng vé ca nhạc.",L:[["Jenny","Want to go out for ice cream?"],["Peter","Not today. {{I'm feeling under the weather}}. I have a sore throat."],["Jenny","Oh no! Guess what? We just won concert tickets!"],["Peter","Wow, {{I'm over the moon}}! But {{I'm fed up with}} this rainy weather, it always makes me sick."]]}]},
+{t:"Kế hoạch & Phản xạ",en:"Plans & Reactions",col:"#5cc3e8",col2:"#f2677a",D:[
+ {t:"Hẹn hò bạn bè",n:"Rủ bạn đi chơi tối và quyết định nghỉ học để xem phim.",L:[["Ryan","{{Are you free}} this weekend? How about going out tonight?"],["Chloe","{{I'd love to}}, but we've been studying since morning. {{Let's call it a day}} and watch a movie at home."],["Ryan","{{Sounds like a plan}}. I'll get some popcorn!"]]},
+ {t:"Đi tiệc về muộn",n:"Chuẩn bị ra về muộn sau bữa tiệc sinh nhật.",L:[["Mike","Look at the time! It's almost midnight."],["Hannah","Oh dear, {{we'd better get going}} before my parents get worried."],["Mike","Don't worry, I'll pick you up on my motorbike and ride you home safely."],["Hannah","Thanks Mike, you're the best!"]]},
+ {t:"Kết quả thi đấu game",n:"Hỏng điện thoại khi đang chơi game cùng bạn bè.",L:[["Ben","My phone broke right when I was playing the match. {{What a pity}}!"],["Claire","Oh no! But hey, our team still won the game!"],["Ben","Really? Wow, {{good for you}}! Glad to hear that!"]]},
+ {t:"Phản xạ đời thường",n:"Nhắc nhở riêng tư và bực mình vì mạng internet chậm.",L:[["Kevin","Stop checking my text messages! {{Mind your own business}}!"],["Rachel","Oops, sorry! I was just looking for the Wi-Fi password. {{It's a piece of cake}} to connect."],["Kevin","Ugh, this slow internet connection {{is driving me crazy}}!"]]}]}
+];
+var P=[["Absolutely!","Chắc chắn rồi! / Hoàn toàn đồng ý!"],["I suppose so.","Tôi đoán là vậy / Cũng được (đồng ý hơi miễn cưỡng)."],["That's for sure.","Chắc chắn rồi / Đúng vậy đó."],["I don't think so.","Tôi không nghĩ vậy."],["No way!","Không đời nào! / Không thể nào!"],["Do you happen to know if...?","Bạn có tình cờ biết... không?"],["Could you tell me if...?","Bạn có thể cho tôi biết... không?"],["What exactly do you mean?","Chính xác thì bạn muốn nói gì?"],["To the best of my knowledge,...","Theo hiểu biết của tôi thì,..."],["If I'm not mistaken,...","Nếu tôi không nhầm thì,..."],["Don't give up!","Đừng bỏ cuộc!"],["You can do it!","Bạn làm được mà!"],["Keep up the good work!","Cứ phát huy nhé! Làm tốt lắm!"],["Hang in there.","Cố lên, kiên trì nhé."],["Go for it!","Cứ thử đi! (I'm behind you 100%: mình ủng hộ bạn hết mình)"],["I'm exhausted.","Tôi kiệt sức rồi."],["I'm starving.","Tôi đói sắp chết rồi."],["I'm feeling under the weather.","Tôi thấy không khỏe, trong người mệt."],["I'm over the moon!","Tôi vui như trên mây!"],["I'm fed up with...","Tôi chán ngấy... rồi."],["Are you free...?","Bạn có rảnh... không?"],["I'd love to, but...","Mình rất muốn, nhưng..."],["We'd better get going.","Mình nên đi thôi."],["Let's call it a day.","Hôm nay dừng ở đây thôi."],["Sounds like a plan.","Nghe được đấy / Chốt kế hoạch vậy."],["What a pity!","Tiếc quá! Thật đáng tiếc!"],["Good for you!","Hay quá! Mừng cho bạn! (Glad to hear that!)"],["Mind your own business!","Đừng xen vào chuyện của người khác!"],["It's a piece of cake.","Dễ như ăn bánh."],["It's driving me crazy!","Nó làm tôi phát điên!"]];
+var E=[
+["A: The movie was so action-packed! – B: ___! The main character was amazing.","Absolutely"],
+["A: Should we order bubble tea for dessert? – B: ___, though I'm trying to cut down on sugar.","I suppose so"],
+["A: Prices here are so high these days. – B: ___!","That's for sure"],
+["A: Do you think they will make a part 2? – B: ___. The director wanted to rest.","I don't think so"],
+["A: Can I borrow your brand new jacket? – B: ___! You lost my hat last week!","No way"],
+["A: Excuse me, ___ there's a coffee shop near here?","Do you happen to know if"],
+["A: ___ you want a quiet place or just a take-away?","Could you tell me if"],
+["A: Let's change our plans. – B: ___? Are we canceling it?","What exactly do you mean"],
+["A: Why change the picnic? – B: ___, it will rain all day.","To the best of my knowledge"],
+["A: Is the park open? – B: ___, it's closed anyway.","If I'm not mistaken"],
+["A: I keep falling! – B: Come on, ___! Everyone falls at first.","Don't give up"],
+["A: I'm scared of the exam. – B: ___! You studied hard.","You can do it"],
+["A: Your homemade cakes are delicious! – B: ___!","Keep up the good work"],
+["A: My legs hurt so much... – B: Just ___. Practice 10 more minutes!","Hang in there"],
+["A: I want to join a baking contest. – B: ___!","Go for it"],
+["A: Do you want to go to the night market? – B: I can't. ___ after walking all day.","I'm exhausted"],
+["A: Do you want some dinner? – B: Yes please! I skipped lunch, so ___.","I'm starving"],
+["A: Want some ice cream? – B: Not today. ___. I have a sore throat.","I'm feeling under the weather"],
+["A: We just won concert tickets! – B: Wow, ___!","I'm over the moon"],
+["A: It's raining again. – B: Yes, ___ this rainy weather. It always makes me sick.","I'm fed up with"],
+["A: ___ this weekend? How about going out tonight?","Are you free"],
+["A: How about going out tonight? – B: ___, but we've been studying since morning.","I'd love to"],
+["A: It's almost midnight. – B: Oh dear, ___ before my parents get worried.","We'd better get going"],
+["A: We've been studying all day. – B: ___ and watch a movie at home.","Let's call it a day"],
+["A: Let's watch a movie at home. – B: ___! I'll get popcorn.","Sounds like a plan"],
+["A: My phone broke during the match. – B: ___!","What a pity"],
+["A: Our team won the game! – B: ___!","Good for you"],
+["A: Stop checking my text messages! ___!","Mind your own business"],
+["A: Is it hard to connect to the Wi-Fi? – B: No, ___.","It's a piece of cake"],
+["A: Is your internet slow? – B: Yes, ___!","It's driving me crazy"]];
+var G=[["absolutely","that's for sure","i suppose so","sounds like a plan","no way","i don't think so","good for you","i'm over the moon"],["don't give up","you can do it","hang in there","go for it","keep up the good work"],["to the best of my knowledge","if i'm not mistaken"],["i'm exhausted","i'm starving","i'm feeling under the weather"],["do you happen to know if","could you tell me if"],["what a pity","no way","i'm fed up with","it's driving me crazy"],["let's call it a day","we'd better get going"],["i'm fed up with","it's driving me crazy"]];
+var COLS=["#f2677a","#2fb3a3","#7a5cc7","#5cc3e8","#fdb827"];
+var app=document.getElementById("app"),chips=document.getElementById("chips");
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function plain(s){return s.replace(/\{\{|\}\}/g,"")}
+function hl(s){return esc(s).replace(/\{\{(.+?)\}\}/g,"<mark>$1</mark>")}
+function fit(w,cap){var r=/^I[' ]/.test(w);return(cap?w[0].toUpperCase():(r?w[0]:w[0].toLowerCase()))+w.slice(1)}
+function grps(a){a=a.toLowerCase();var s=[a];G.forEach(function(g){if(g.indexOf(a)>-1)s=s.concat(g)});return s}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function isCap(s){return /(: |\. |\? |! )___/.test(s)||/^___/.test(s)}
+var html="",ch="",DL=[],dn=0;
+T.forEach(function(tp,i){
+  ch+='<a href="#cd'+(i+1)+'" data-t="cd'+(i+1)+'">Chủ đề '+(i+1)+'</a>';
+  html+='<section class="sec" id="cd'+(i+1)+'" style="--col:'+tp.col+';--col2:'+tp.col2+'"><svg class="blob" style="'+(i%2?'left:-80px':'right:-80px')+';top:30px;width:200px" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="'+tp.col+'" opacity=".22"/><circle cx="50" cy="50" r="28" fill="'+tp.col2+'" opacity=".25"/></svg><div class="wrap"><span class="tag">Chủ đề '+(i+1)+'</span><h2>'+esc(tp.t)+'</h2><p class="vi">'+esc(tp.en)+'</p>';
+  tp.D.forEach(function(d){
+    var di=DL.length;DL.push(d);var sp=[];d.L.forEach(function(l){if(sp.indexOf(l[0])<0)sp.push(l[0])});d.sp=sp;dn++;
+    html+='<h3>Hội thoại '+dn+': '+esc(d.t)+'</h3><p class="vi">'+esc(d.n)+'</p><button class="play" type="button" data-p="'+di+'"><span>▶</span> Nghe cả đoạn</button><div class="chat">';
+    d.L.forEach(function(l,j){html+='<div class="line'+(sp.indexOf(l[0])===1?' r':'')+'" data-d="'+di+'" data-l="'+j+'"><div class="av">'+l[0][0]+'</div><div class="bub"><small>'+l[0]+'</small>'+hl(l[1])+'</div></div>'});
+    html+='</div>';
+  });
+  html+='</div></section>';
+});
+ch+='<a href="#mc" data-t="mc">Mẫu câu</a><a href="#bt" data-t="bt">Bài tập</a>';
+html+='<section class="sec" id="mc" style="--col:#2fb3a3"><div class="wrap"><span class="tag">30 cụm từ</span><h2>Mẫu câu trong bài</h2><p class="vi">Bấm vào thẻ để nghe phát âm</p><div class="grid">';
+P.forEach(function(p,k){html+='<div class="idi" data-say="'+esc(p[0].replace(/\.\.\.\??/g,"").replace(/,$/,""))+'" style="--col:'+COLS[k%5]+';transition-delay:'+((k%6)*60)+'ms"><i>🔊</i><b>'+esc(p[0])+'</b><span>'+esc(p[1])+'</span><em>'+(k+1)+'</em></div>'});
+html+='</div></div></section><section class="sec" id="bt" style="--col:#7a5cc7"><div class="wrap"><span class="tag">Bài tập</span><h2>30 câu điền vào chỗ trống</h2><p class="vi">Chọn đáp án, trang sẽ chấm và giải nghĩa ngay.</p><div class="score"><span id="sc">Đúng 0/30</span><div class="trk"><div class="fill" id="fill"></div></div><span id="done">0 đã làm</span></div><div id="exs"></div><div class="final" id="final"><h3 id="fh"></h3><p id="fp"></p><button id="redo" type="button">Làm lại từ đầu</button></div></div></section>';
+app.innerHTML=html;chips.innerHTML=ch;
+var bs="";["#5b6fd0","#f2677a","#2fb3a3","#fdb827","#7a5cc7","#5cc3e8","#f2677a"].forEach(function(c){bs+='<svg viewBox="0 0 26 20"><path d="M0 4 L13 10 L26 2 L16 16 L13 11 L8 18z" fill="'+c+'"/></svg>'});
+document.querySelector(".birds").innerHTML=bs;
+var exs=document.getElementById("exs"),right=0,answered=0;
+function buildEx(){
+  right=0;answered=0;var h="",pool=E.map(function(e){return e[1]});
+  E.forEach(function(e,i){
+    var ans=e[1],g=grps(ans),cap=isCap(e[0]);
+    var ds=shuffle(pool.filter(function(x){return g.indexOf(x.toLowerCase())<0})).slice(0,3),os=shuffle([ans].concat(ds));
+    h+='<div class="ex" data-i="'+i+'" style="--col:'+COLS[i%5]+'"><span class="n">'+(i+1)+'</span><div class="q">';
+    e[0].split(" – ").forEach(function(p){h+="<p>"+esc(p).replace("___",'<span class="blank">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>')+"</p>"});
+    h+='</div><div class="opts">';
+    os.forEach(function(o){h+='<button type="button" class="opt" data-a="'+esc(o)+'">'+esc(fit(o,cap))+'</button>'});
+    h+='</div><div class="fb"></div></div>';
+  });
+  exs.innerHTML=h;upd();document.getElementById("final").classList.remove("show");
+}
+function upd(){document.getElementById("sc").textContent="Đúng "+right+"/30";document.getElementById("done").textContent=answered+" đã làm";document.getElementById("fill").style.width=(answered/30*100)+"%"}
+exs.addEventListener("click",function(e){
+  var s=e.target.closest(".say-btn");if(s){speakText(s.closest(".ex").dataset.full);return}
+  var b=e.target.closest(".opt");if(!b||b.disabled)return;
+  var ex=b.closest(".ex"),i=+ex.dataset.i,ans=E[i][1],good=b.dataset.a===ans,cap=isCap(E[i][0]);
+  ex.querySelectorAll(".opt").forEach(function(o){o.disabled=true;if(o.dataset.a===ans)o.classList.add("ok")});
+  if(!good)b.classList.add("no");
+  ex.classList.add("done",good?"ok":"bad");
+  var fill=fit(ans,cap),bl=ex.querySelector(".blank");bl.textContent=fill;bl.classList.add("f");
+  var m=P[i][1],full=E[i][0].split(" – ").map(function(x){return x.replace("___",fill)}).join(" ");
+  ex.dataset.full=full;
+  ex.querySelector(".fb").innerHTML=(good?"<b>🎉 Chính xác!</b> ":"<b>Chưa đúng.</b> Đáp án: <b>"+esc(fill)+"</b>. ")+"<i>"+esc(P[i][0])+"</i> – "+esc(m)+' <button class="say-btn" type="button">🔊 Nghe cả câu</button>';
+  answered++;if(good)right++;upd();
+  if(answered===30){var f=document.getElementById("final");document.getElementById("fh").textContent=right>=27?"Xuất sắc! 🏆":right>=20?"Làm tốt lắm! 👏":"Cố lên, ôn lại nhé! 💪";document.getElementById("fp").textContent="Bạn đúng "+right+"/30 câu.";f.classList.add("show");f.scrollIntoView({behavior:"smooth",block:"center"})}
+});
+document.getElementById("redo").onclick=function(){buildEx();document.getElementById("bt").scrollIntoView({behavior:"smooth"})};
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var el=e.target,dl=el.classList.contains("line")?(+el.dataset.l%3)*90:0;setTimeout(function(){el.classList.add("in")},dl);io.unobserve(el)}})},{threshold:.1});
+document.querySelectorAll(".line,.idi").forEach(function(el){io.observe(el)});
+buildEx();
+var secs=[].slice.call(document.querySelectorAll(".sec")),links=[].slice.call(chips.querySelectorAll("a")),tick=false;
+function onScroll(){var h=document.documentElement,sc=h.scrollTop||document.body.scrollTop;
+  document.getElementById("bar").style.transform="scaleX("+(sc/(h.scrollHeight-h.clientHeight))+")";tick=false}
+addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
+var navIO=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){var on=a.dataset.t===e.target.id;a.classList.toggle("on",on);if(on)chips.scrollTo({left:a.offsetLeft-chips.clientWidth/2+a.offsetWidth/2})})}})},{rootMargin:"-40% 0px -55% 0px"});
+secs.forEach(function(s){navIO.observe(s)});
+var heroEl=document.querySelector(".hero");new IntersectionObserver(function(es){heroEl.classList.toggle("off",!es[0].isIntersecting)}).observe(heroEl);
+var synth=window.speechSynthesis,voices=[],vSel=document.getElementById("voice"),qid=0;
+function score(v){var s=0,n=v.name+" "+v.lang;
+  if(/natural|neural|online|premium|enhanced/i.test(n))s+=50;
+  if(/google/i.test(n))s+=30;
+  if(/samantha|aria|jenny|guy|ava|allison|daniel|karen|moira|zoe|serena|nicky|evan/i.test(n))s+=20;
+  if(/en[-_]US/i.test(v.lang))s+=10;else if(/en[-_]GB/i.test(v.lang))s+=6;
+  if(/compact|espeak|novelty|bad news|bahh|bells|boing|bubbles|cellos|deranged|good news|hysterical|pipe organ|trinoids|whisper|zarvox|albert|fred|junior|kathy|ralph/i.test(n))s-=60;
+  return s}
+function loadVoices(){if(!synth)return;
+  voices=synth.getVoices().filter(function(v){return /^en/i.test(v.lang)}).sort(function(a,b){return score(b)-score(a)});
+  vSel.innerHTML='<option value="auto">Tự động (giọng hay nhất)</option>';
+  voices.forEach(function(v,i){var o=document.createElement("option");o.value=i;o.textContent=v.name+" ("+v.lang+")";vSel.appendChild(o)})}
+if(synth){loadVoices();synth.onvoiceschanged=loadVoices}else{document.querySelector(".tools").insertAdjacentHTML("beforeend","<span>Trình duyệt này chưa hỗ trợ giọng đọc.</span>")}
+function pick(k){if(vSel.value!=="auto")return voices[+vSel.value]||null;if(!voices.length)return null;if(!k)return voices[0];var top=score(voices[0]);return voices.filter(function(v){return v.name!==voices[0].name&&score(v)>=top-35})[0]||voices[0]}
+function speak(t,k,done){var u=new SpeechSynthesisUtterance(t);u.lang="en-US";var v=pick(k);if(v){u.voice=v;u.lang=v.lang}
+  u.rate=parseFloat(document.getElementById("rate").value);u.pitch=(vSel.value==="auto"&&voices.length>1)?1:(k?1.12:.95);u.onend=done;u.onerror=done;synth.speak(u)}
+function speakText(t){if(!synth)return;stopAll();var parts=t.split(/(?=\b[AB]: )/),k=0,my=qid;(function nx(){if(my!==qid||k>=parts.length)return;var p=parts[k],sp=/^B:/.test(p)?1:0;k++;speak(p.replace(/^[AB]:\s*/,""),sp,function(){setTimeout(nx,250)})})()}
+function clearSay(){document.querySelectorAll(".line.say").forEach(function(l){l.classList.remove("say")});document.querySelectorAll(".play.live").forEach(function(p){p.classList.remove("live");p.firstChild.textContent="▶"})}
+function stopAll(){qid++;if(synth)synth.cancel();clearSay()}
+function playLine(di,li){if(!synth)return;stopAll();var my=qid,d=DL[di],el=document.querySelector('.line[data-d="'+di+'"][data-l="'+li+'"]');el.classList.add("say");
+  speak(plain(d.L[li][1]),d.sp.indexOf(d.L[li][0]),function(){if(my===qid)el.classList.remove("say")})}
+function playAll(di,btn){if(!synth)return;var was=btn.classList.contains("live");stopAll();if(was)return;var my=qid,d=DL[di],j=0;btn.classList.add("live");btn.firstChild.textContent="■";
+  (function nx(){if(my!==qid)return;document.querySelectorAll(".line.say").forEach(function(l){l.classList.remove("say")});
+    if(j>=d.L.length){clearSay();return}
+    var el=document.querySelector('.line[data-d="'+di+'"][data-l="'+j+'"]');el.classList.add("say","in");el.scrollIntoView({behavior:"smooth",block:"center"});
+    var l=d.L[j++];speak(plain(l[1]),d.sp.indexOf(l[0]),function(){setTimeout(nx,350)})})()}
+app.addEventListener("click",function(e){
+  var p=e.target.closest(".play");if(p){playAll(+p.dataset.p,p);return}
+  var l=e.target.closest(".line");if(l){playLine(+l.dataset.d,+l.dataset.l);return}
+  var i=e.target.closest(".idi");if(i&&synth){stopAll();speak(i.dataset.say,0,function(){})}});
+document.getElementById("stop").onclick=stopAll;
+document.getElementById("theme").onclick=function(){var r=document.documentElement,dark=getComputedStyle(r).getPropertyValue("--bg").trim()==="#12163a";r.setAttribute("data-theme",dark?"light":"dark")};
+addEventListener("pagehide",stopAll);
+</script>
+</body>
+</html>
